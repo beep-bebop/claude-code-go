@@ -1,0 +1,38 @@
+{
+  "id": "example-plugin",
+  "name": "Example Plugin",
+  "version": "1.0.0",
+  "description": "An example plugin demonstrating the plugin system",
+  "author": "Claude Code Go Team",
+  "enabled": true,
+  "hooks": [
+    {
+      "name": "LogToolUse",
+      "type": "PreToolUse",
+      "description": "Logs tool usage before execution",
+      "handler": "logToolUse"
+    },
+    {
+      "name": "LogResponse",
+      "type": "PostMessage",
+      "description": "Logs Claude responses",
+      "handler": "logResponse"
+    }
+  ],
+  "skills": [
+    {
+      "id": "code-review",
+      "name": "Code Review",
+      "description": "Reviews code for best practices",
+      "trigger": "/review",
+      "handler": "performCodeReview"
+    },
+    {
+      "id": "commit-helper",
+      "name": "Commit Helper",
+      "description": "Helps write commit messages",
+      "trigger": "/commit",
+      "handler": "generateCommitMessage"
+    }
+  ]
+}

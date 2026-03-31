@@ -1,0 +1,10 @@
+model: deepseek-chat
+base_url: https://api.deepseek.com/v1
+max_tokens: 4096
+temperature: 1.0
+timeout: 60
+stream: true
+verbose: false
+auto_save: true
+max_conversations: 100
+history_size: 1000
